@@ -7,9 +7,17 @@ scale_resize.py - обрезает и меняет размер изображе
 [[https://github.com/ink-ru/GIMP/blob/master/img/1.jpg|alt=GIMP instalation]]
 [[https://github.com/ink-ru/GIMP/blob/master/img/2.jpg|alt=GIMP python support]]
 
-Путь к паке плагинов всегда можно посмотреть в настройках.
+Путь к паке плагинов всегда можно посмотреть в настройках. По умолчанию это - C:\Users\User_name\.gimp-2.8\plug-ins (где User_name - имя вашего пользователя).
 
 [[https://github.com/ink-ru/GIMP/blob/master/img/3.jpg|alt=GIMP pludins path in Windows]]
+
+Для того чтобы данная директория гарантированно появилась, необходимо хоть раз запустить GIMP.
+
+Перейдите по ссылке и (путем нажатия Ctrl+S) сохраните файл скрипта в папку с плагинами вашего пользователя.
+
+[[https://github.com/ink-ru/GIMP/blob/master/img/4.jpg|alt=GIMP pludin saving]]
+
+Перезапустите GIMP. Теперь вы можете вызвать плагин для любого изображения выбрав пункт меню "Фильтры" - "DoItUp" - "Resize & scale".
 
 
 
