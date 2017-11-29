@@ -27,11 +27,11 @@ scale_resize.py - обрезает и меняет размер изображе
 
 Внимание! Плагин автоматически перезаписывает открытый файл после обрезки. При этом качественные характеристики берутся из настроек по умолчанию. Изменить их можно при ручном сохранении изображения (см. рис. ниже)
 
-[[https://github.com/ink-ru/GIMP/blob/master/img/7.jpg|alt=GIMP saving quality]]
+[[https://github.com/ink-ru/GIMP/blob/master/img/8.jpg|alt=GIMP saving quality]]
 
 Для ускорения запуска плагина для его запуска можно задать сочетание клавиш в пункте меню - "Правка" - "Комбинации клавиш". В поиске наберите название плагина - "Resize & scale" и установите сочетание клавиш в специальном поле.
 
-[[https://github.com/ink-ru/GIMP/blob/master/img/8.jpg|alt=GIMP pludin shortcut]]
+[[https://github.com/ink-ru/GIMP/blob/master/img/7.jpg|alt=GIMP pludin shortcut]]
 
 
 
