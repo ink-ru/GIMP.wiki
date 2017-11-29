@@ -7,7 +7,7 @@ scale_resize.py - обрезает и меняет размер изображе
 [[https://github.com/ink-ru/GIMP/blob/master/img/1.jpg|alt=GIMP instalation]]
 [[https://github.com/ink-ru/GIMP/blob/master/img/2.jpg|alt=GIMP python support]]
 
-Путь к паке плагинов всегда можно посмотреть в настройках. По умолчанию это - C:\Users\User_name\.gimp-2.8\plug-ins (где User_name - имя вашего пользователя).
+Путь к паке плагинов всегда можно посмотреть в настройках. По умолчанию это - C:\Users\User_name\\.gimp-2.8\plug-ins (где User_name - имя вашего пользователя).
 
 [[https://github.com/ink-ru/GIMP/blob/master/img/3.jpg|alt=GIMP pludins path in Windows]]
 
