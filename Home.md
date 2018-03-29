@@ -33,6 +33,7 @@ scale_resize.py - обрезает и меняет размер изображе
 
 [[https://github.com/ink-ru/GIMP/blob/master/img/7.jpg|alt=GIMP pludin shortcut]]
 
-
+Если вам больше нравится задавать размеры без использования соотношения сторон, используйте скрипт - resize.py
+(https://raw.githubusercontent.com/ink-ru/GIMP/master/resize.py)
 
 
